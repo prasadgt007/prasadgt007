@@ -16,8 +16,8 @@ B.Tech, Computer Science & Engineering, MIT ADT University (2025)
 | Project | What it does | Built with |
 |---|---|---|
 | **[Baymax](https://github.com/prasadgt007/project-baymax)** | Healthcare assistant: symptom triage with follow-up questions, answers from the patient's own records (RAG), appointment booking, and pre-visit briefs for doctors. Personal project, built solo; the original version won the Bold Leap Award at Accelirate's Agentic Hackathon. | LangGraph, DeepAgents, MCP, Supabase (pgvector), LangSmith |
-| **[BillBot](https://github.com/prasadgt007/BillBot)** | WhatsApp agent that turns handwritten bills, voice notes, and text orders (Hindi, Marathi, English) into GST invoices. Built solo in 24 hours at the AIBoomi Hackathon. | Gemini, Twilio WhatsApp API, Flask, ReportLab |
-| **[Crop health from RGB images](https://github.com/prasadgt007/Effects-of-Pesticides-NDVI)** | Research on estimating NDVI without multispectral sensors. Published at DELCON-2024 ([IEEE Xplore](https://ieeexplore.ieee.org/document/10866473/)). | VGG19, conditional GAN (PyTorch) |
+| **[BillBot](https://github.com/prasadgt007/BillBot)** | WhatsApp agent that turns handwritten bills, voice notes, and text orders (Hindi, Marathi, English) into invoices in India's GST format. Built solo in 24 hours at the AIBoomi Hackathon. | Gemini, Twilio WhatsApp API, Flask, ReportLab |
+| **[Crop health from RGB images](https://github.com/prasadgt007/Effects-of-Pesticides-NDVI)** | Co-authored research on estimating NDVI without multispectral sensors, published at DELCON-2024 ([IEEE Xplore](https://ieeexplore.ieee.org/document/10866473/)). My part: the literature review on agricultural sensors, cameras, and drone imaging, and co-writing the paper. | VGG19, conditional GAN (team code) |
 
 ### Tools
 
